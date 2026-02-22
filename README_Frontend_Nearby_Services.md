@@ -119,6 +119,9 @@ Application runs at:
 http://localhost:5173
 ```
 
+```
+Admin Login URL: http://localhost:5173/login
+```
 ---
 
 # 🔗 Backend Integration
